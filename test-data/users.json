@@ -1,0 +1,34 @@
+{
+  "validUsers": [
+    {
+      "role": "Admin",
+      "userName": "Admin User",
+      "email": "admin@shophub.com",
+      "password": "admin123"
+    },
+    {
+      "role": "User",
+      "userName": "John Doe",
+      "email": "user@example.com",
+      "password": "user123"
+    },
+    {
+      "role": "Guest",
+      "userName": "Guest User",
+      "email": "guest@demo.com",
+      "password": "guest123"
+    }
+  ],
+  "invalidCredentials": [
+    {
+      "name": "Invalid Email",
+      "email": "wrong@test.com",
+      "password": "user123"
+    },
+    {
+      "name": "Invalid Password",
+      "email": "user@example.com",
+      "password": "wrong123"
+    }
+  ]
+}

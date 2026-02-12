@@ -1,0 +1,15 @@
+{
+  "name": "syook-playwright",
+  "version": "1.0.0",
+  "description": "Playwright UI automation framework for Syook QA assignment",
+  "type": "commonjs",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2"
+  }
+}
